@@ -2406,11 +2406,12 @@
   {
     "name": "Aniyomi: WcoAnimeDub",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoanimedub",
-    "apk": "aniyomi-en.wcoanimedub-v14.16.apk",
+    "apk": "aniyomi-en.wcoanimedub-v14.17.apk",
     "lang": "en",
-    "code": 16,
-    "version": "14.16",
+    "code": 17,
+    "version": "14.17",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "WcoAnimeDub",
@@ -2419,17 +2420,17 @@
         "baseUrl": "https://www.wcoanimedub.tv",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: WcoAnimeSub",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoanimesub",
-    "apk": "aniyomi-en.wcoanimesub-v14.16.apk",
+    "apk": "aniyomi-en.wcoanimesub-v14.17.apk",
     "lang": "en",
-    "code": 16,
-    "version": "14.16",
+    "code": 17,
+    "version": "14.17",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "WcoAnimeSub",
@@ -2438,17 +2439,17 @@
         "baseUrl": "https://www.wcoanimesub.tv",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: WcoForever",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoforever",
-    "apk": "aniyomi-en.wcoforever-v14.16.apk",
+    "apk": "aniyomi-en.wcoforever-v14.17.apk",
     "lang": "en",
-    "code": 16,
-    "version": "14.16",
+    "code": 17,
+    "version": "14.17",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "WcoForever",
@@ -2457,17 +2458,17 @@
         "baseUrl": "https://www.wcoforever.net",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: Wcofun",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcofun",
-    "apk": "aniyomi-en.wcofun-v14.30.apk",
+    "apk": "aniyomi-en.wcofun-v14.31.apk",
     "lang": "en",
-    "code": 30,
-    "version": "14.30",
+    "code": 31,
+    "version": "14.31",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "Wcofun",
@@ -2476,17 +2477,17 @@
         "baseUrl": "https://www.wcoflix.tv",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: WCOStream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcostream",
-    "apk": "aniyomi-en.wcostream-v14.21.apk",
+    "apk": "aniyomi-en.wcostream-v14.22.apk",
     "lang": "en",
-    "code": 21,
-    "version": "14.21",
+    "code": 22,
+    "version": "14.22",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "WCOStream",
@@ -2495,17 +2496,17 @@
         "baseUrl": "https://www.wcostream.tv",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: WcoTv",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcotv",
-    "apk": "aniyomi-en.wcotv-v14.16.apk",
+    "apk": "aniyomi-en.wcotv-v14.17.apk",
     "lang": "en",
-    "code": 16,
-    "version": "14.16",
+    "code": 17,
+    "version": "14.17",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "WcoTv",
@@ -2514,8 +2515,7 @@
         "baseUrl": "https://www.wco.tv",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: XAnime",
