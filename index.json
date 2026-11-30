@@ -4465,10 +4465,10 @@
   {
     "name": "Aniyomi: AnimesFHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesfhd",
-    "apk": "aniyomi-pt.animesfhd-v16.2.apk",
+    "apk": "aniyomi-pt.animesfhd-v16.4.apk",
     "lang": "pt-BR",
-    "code": 2,
-    "version": "16.2",
+    "code": 4,
+    "version": "16.4",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
