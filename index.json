@@ -1513,11 +1513,12 @@
   {
     "name": "Aniyomi: AniHQ",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anihq",
-    "apk": "aniyomi-en.anihq-v16.8.apk",
+    "apk": "aniyomi-en.anihq-v16.9.apk",
     "lang": "en",
-    "code": 8,
-    "version": "16.8",
+    "code": 9,
+    "version": "16.9",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "AniHQ",
@@ -1526,8 +1527,7 @@
         "baseUrl": "https://anihq.cc",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: Anikage",
@@ -4465,10 +4465,10 @@
   {
     "name": "Aniyomi: AnimesFHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesfhd",
-    "apk": "aniyomi-pt.animesfhd-v16.4.apk",
+    "apk": "aniyomi-pt.animesfhd-v16.5.apk",
     "lang": "pt-BR",
-    "code": 4,
-    "version": "16.4",
+    "code": 5,
+    "version": "16.5",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
