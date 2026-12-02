@@ -1568,25 +1568,6 @@
     "contentWarning": "MIXED"
   },
   {
-    "name": "Aniyomi: AniKuro",
-    "pkg": "eu.kanade.tachiyomi.animeextension.en.anikuro",
-    "apk": "aniyomi-en.anikuro-v16.12.apk",
-    "lang": "en",
-    "code": 12,
-    "version": "16.12",
-    "nsfw": 1,
-    "sources": [
-      {
-        "name": "AniKuro",
-        "lang": "en",
-        "id": "5301034000422404358",
-        "baseUrl": "https://anikuro.to",
-        "versionId": 1
-      }
-    ],
-    "contentWarning": "MIXED"
-  },
-  {
     "name": "Aniyomi: AniList",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anilist",
     "apk": "aniyomi-en.anilist-v16.16.apk",
@@ -2406,10 +2387,10 @@
   {
     "name": "Aniyomi: WcoAnimeDub",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoanimedub",
-    "apk": "aniyomi-en.wcoanimedub-v14.17.apk",
+    "apk": "aniyomi-en.wcoanimedub-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "14.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2425,10 +2406,10 @@
   {
     "name": "Aniyomi: WcoAnimeSub",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoanimesub",
-    "apk": "aniyomi-en.wcoanimesub-v14.17.apk",
+    "apk": "aniyomi-en.wcoanimesub-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "14.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2444,10 +2425,10 @@
   {
     "name": "Aniyomi: WcoForever",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoforever",
-    "apk": "aniyomi-en.wcoforever-v14.17.apk",
+    "apk": "aniyomi-en.wcoforever-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "14.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2463,10 +2444,10 @@
   {
     "name": "Aniyomi: Wcofun",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcofun",
-    "apk": "aniyomi-en.wcofun-v14.31.apk",
+    "apk": "aniyomi-en.wcofun-v16.32.apk",
     "lang": "en",
-    "code": 31,
-    "version": "14.31",
+    "code": 32,
+    "version": "16.32",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2482,10 +2463,10 @@
   {
     "name": "Aniyomi: WCOStream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcostream",
-    "apk": "aniyomi-en.wcostream-v14.22.apk",
+    "apk": "aniyomi-en.wcostream-v16.23.apk",
     "lang": "en",
-    "code": 22,
-    "version": "14.22",
+    "code": 23,
+    "version": "16.23",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2501,10 +2482,10 @@
   {
     "name": "Aniyomi: WcoTv",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcotv",
-    "apk": "aniyomi-en.wcotv-v14.17.apk",
+    "apk": "aniyomi-en.wcotv-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "14.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
