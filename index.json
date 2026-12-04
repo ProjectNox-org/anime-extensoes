@@ -4863,6 +4863,25 @@
     ]
   },
   {
+    "name": "Aniyomi: HypeTv",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.hypetv",
+    "apk": "aniyomi-pt.hypetv-v16.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "NSFW",
+    "sources": [
+      {
+        "name": "HypeTv",
+        "lang": "pt-BR",
+        "id": "1930476295288911697",
+        "baseUrl": "https://hypetvbr.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Meus Animes",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.meusanimes",
     "apk": "aniyomi-pt.meusanimes-v16.9.apk",
