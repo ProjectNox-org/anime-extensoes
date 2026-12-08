@@ -4653,6 +4653,25 @@
     "contentWarning": "SAFE"
   },
   {
+    "name": "Aniyomi: Anistream",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.anistream",
+    "apk": "aniyomi-pt.anistream-v16.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Anistream",
+        "lang": "pt-BR",
+        "id": "7426308793267073755",
+        "baseUrl": "https://anistream.biz",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Anitube",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.anitube",
     "apk": "aniyomi-pt.anitube-v16.34.apk",
