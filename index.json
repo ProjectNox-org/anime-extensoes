@@ -646,11 +646,12 @@
   {
     "name": "Aniyomi: Newgrounds",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.newgrounds",
-    "apk": "aniyomi-all.newgrounds-v14.3.apk",
+    "apk": "aniyomi-all.newgrounds-v16.4.apk",
     "lang": "all",
-    "code": 3,
-    "version": "14.3",
+    "code": 4,
+    "version": "16.4",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "Newgrounds",
@@ -659,8 +660,7 @@
         "baseUrl": "https://www.newgrounds.com",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: Nyaa (Torrent)",
@@ -3166,11 +3166,12 @@
   {
     "name": "Aniyomi: Latanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.latanime",
-    "apk": "aniyomi-es.latanime-v14.56.apk",
+    "apk": "aniyomi-es.latanime-v16.57.apk",
     "lang": "es",
-    "code": 56,
-    "version": "14.56",
-    "nsfw": 0,
+    "code": 57,
+    "version": "16.57",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "Latanime",
@@ -3179,8 +3180,7 @@
         "baseUrl": "https://latanime.org",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: LegionAnime",
