@@ -1170,6 +1170,25 @@
     "contentWarning": "SAFE"
   },
   {
+    "name": "Aniyomi: FM FTP",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.fmftp",
+    "apk": "aniyomi-bn.fmftp-v16.1.apk",
+    "lang": "bn",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "FM FTP",
+        "lang": "bn",
+        "id": "1425651484399947758",
+        "baseUrl": "https://fmftp.net",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Anime-Base",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.animebase",
     "apk": "aniyomi-de.animebase-v14.56.apk",
@@ -1512,6 +1531,25 @@
     "contentWarning": "SAFE"
   },
   {
+    "name": "Aniyomi: AnimeHeaven",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animeheaven",
+    "apk": "aniyomi-en.animeheaven-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "AnimeHeaven",
+        "lang": "en",
+        "id": "8357740258782507555",
+        "baseUrl": "https://animeheaven.me",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: AnimeKhor",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animekhor",
     "apk": "aniyomi-en.animekhor-v14.36.apk",
@@ -1776,6 +1814,25 @@
       }
     ],
     "contentWarning": "SAFE"
+  },
+  {
+    "name": "Aniyomi: FlixHub",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.flixhub",
+    "apk": "aniyomi-en.flixhub-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "FlixHub",
+        "lang": "en",
+        "id": "5264620024545157065",
+        "baseUrl": "https://flixhub.net",
+        "versionId": 1
+      }
+    ]
   },
   {
     "name": "Aniyomi: Gotaku",
@@ -3706,11 +3763,12 @@
   {
     "name": "Aniyomi: VVVVID",
     "pkg": "eu.kanade.tachiyomi.animeextension.it.vvvvid",
-    "apk": "aniyomi-it.vvvvid-v14.2.apk",
+    "apk": "aniyomi-it.vvvvid-v16.3.apk",
     "lang": "it",
-    "code": 2,
-    "version": "14.2",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "VVVVID",
@@ -3719,8 +3777,7 @@
         "baseUrl": "https://www.vvvvid.it",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: Aniweek",
