@@ -5017,21 +5017,21 @@
   {
     "name": "Aniyomi: RedeToons",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.redetoons",
-    "apk": "aniyomi-pt.redetoons-v16.7.apk",
+    "apk": "aniyomi-pt.redetoons-v16.8.apk",
     "lang": "pt-BR",
-    "code": 7,
-    "version": "16.7",
+    "code": 8,
+    "version": "16.8",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "RedeToons",
         "lang": "pt-BR",
         "id": "5791416117185453153",
-        "baseUrl": "https://redetoons.li",
+        "baseUrl": "https://redetoons.app",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: Saimo TV",
