@@ -2083,11 +2083,12 @@
   {
     "name": "Aniyomi: KissKH",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.kisskh",
-    "apk": "aniyomi-en.kisskh-v16.19.apk",
+    "apk": "aniyomi-en.kisskh-v16.20.apk",
     "lang": "en",
-    "code": 19,
-    "version": "16.19",
+    "code": 20,
+    "version": "16.20",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "KissKH",
@@ -2096,17 +2097,17 @@
         "baseUrl": "https://kisskh.ovh",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: AnimeKai (Unoriginal)",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.kotokai",
-    "apk": "aniyomi-en.kotokai-v16.20.apk",
+    "apk": "aniyomi-en.kotokai-v16.21.apk",
     "lang": "en",
-    "code": 20,
-    "version": "16.20",
+    "code": 21,
+    "version": "16.21",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "AnimeKai (Unoriginal)",
@@ -2115,8 +2116,7 @@
         "baseUrl": "https://animekaitv.to",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: LuciferDonghua",
@@ -4142,21 +4142,21 @@
   {
     "name": "Aniyomi: Toonitalia",
     "pkg": "eu.kanade.tachiyomi.animeextension.it.toonitalia",
-    "apk": "aniyomi-it.toonitalia-v14.45.apk",
+    "apk": "aniyomi-it.toonitalia-v14.46.apk",
     "lang": "it",
-    "code": 45,
-    "version": "14.45",
+    "code": 46,
+    "version": "14.46",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "Toonitalia",
         "lang": "it",
         "id": "8903679906651673401",
-        "baseUrl": "https://toonitalia.green",
+        "baseUrl": "https://toonitalia.xyz",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: VVVVID",
@@ -5207,11 +5207,12 @@
   {
     "name": "Aniyomi: Animelib",
     "pkg": "eu.kanade.tachiyomi.animeextension.ru.animelib",
-    "apk": "aniyomi-ru.animelib-v14.28.apk",
+    "apk": "aniyomi-ru.animelib-v14.29.apk",
     "lang": "ru",
-    "code": 28,
-    "version": "14.28",
+    "code": 29,
+    "version": "14.29",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "Animelib",
@@ -5220,8 +5221,7 @@
         "baseUrl": "https://animelib.org/ru",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: Animevost",
