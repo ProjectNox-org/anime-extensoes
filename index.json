@@ -1645,6 +1645,25 @@
     "contentWarning": "MIXED"
   },
   {
+    "name": "Aniyomi: AnimeSuge",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animesuge",
+    "apk": "aniyomi-en.animesuge-v16.12.apk",
+    "lang": "en",
+    "code": 12,
+    "version": "16.12",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "AnimeSuge",
+        "lang": "en",
+        "id": "4822448058854680831",
+        "baseUrl": "https://animesuge.cz",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: AnimeTake",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animetake",
     "apk": "aniyomi-en.animetake-v16.31.apk",
@@ -1776,6 +1795,25 @@
       }
     ],
     "contentWarning": "NSFW"
+  },
+  {
+    "name": "Aniyomi: Chikianimation",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.chikianimation",
+    "apk": "aniyomi-en.chikianimation-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Chikianimation",
+        "lang": "en",
+        "id": "4754747369317005541",
+        "baseUrl": "https://chikianimation.com",
+        "versionId": 1
+      }
+    ]
   },
   {
     "name": "Aniyomi: Cinejoy",
