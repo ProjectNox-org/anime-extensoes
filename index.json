@@ -1609,11 +1609,12 @@
   {
     "name": "Aniyomi: AnimeGG",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animegg",
-    "apk": "aniyomi-en.animegg-v14.3.apk",
+    "apk": "aniyomi-en.animegg-v16.4.apk",
     "lang": "en",
-    "code": 3,
-    "version": "14.3",
+    "code": 4,
+    "version": "16.4",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "AnimeGG",
@@ -1622,8 +1623,7 @@
         "baseUrl": "https://www.animegg.org",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: AnimeHeaven",
