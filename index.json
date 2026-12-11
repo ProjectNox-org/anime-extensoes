@@ -1170,6 +1170,63 @@
     "contentWarning": "SAFE"
   },
   {
+    "name": "Aniyomi: AgniSYS",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.agnisys",
+    "apk": "aniyomi-bn.agnisys-v16.2.apk",
+    "lang": "bn",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "AgniSYS",
+        "lang": "bn",
+        "id": "4451630128151415904",
+        "baseUrl": "http://182.252.81.180:8096",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Amader FTP",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.amaderftp",
+    "apk": "aniyomi-bn.amaderftp-v16.2.apk",
+    "lang": "bn",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Amader FTP",
+        "lang": "bn",
+        "id": "2688910832866325183",
+        "baseUrl": "http://amaderftp.net:8096",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Fanush",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.fanush",
+    "apk": "aniyomi-bn.fanush-v16.2.apk",
+    "lang": "bn",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Fanush",
+        "lang": "bn",
+        "id": "4178313091122649270",
+        "baseUrl": "http://103.132.95.221:8096",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: FM FTP",
     "pkg": "eu.kanade.tachiyomi.animeextension.bn.fmftp",
     "apk": "aniyomi-bn.fmftp-v16.1.apk",
@@ -1184,6 +1241,44 @@
         "lang": "bn",
         "id": "1425651484399947758",
         "baseUrl": "https://fmftp.net",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Bijoy",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy",
+    "apk": "aniyomi-bn.jellyfinbijoy-v16.2.apk",
+    "lang": "bn",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Bijoy",
+        "lang": "bn",
+        "id": "7309731732699516411",
+        "baseUrl": "http://10.20.30.50",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: RoarZone",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.roarzone",
+    "apk": "aniyomi-bn.roarzone-v16.2.apk",
+    "lang": "bn",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "RoarZone",
+        "lang": "bn",
+        "id": "2547646051989995049",
+        "baseUrl": "https://play.roarzone.net",
         "versionId": 1
       }
     ]
