@@ -3224,11 +3224,12 @@
   {
     "name": "Aniyomi: PelisPlusHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
-    "apk": "aniyomi-es.pelisplushd-v14.108.apk",
+    "apk": "aniyomi-es.pelisplushd-v16.109.apk",
     "lang": "es",
-    "code": 108,
-    "version": "14.108",
+    "code": 109,
+    "version": "16.109",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "PelisPlusHD",
@@ -3237,16 +3238,15 @@
         "baseUrl": "https://pelisplushd.bz",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: PelisPlusPh",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
-    "apk": "aniyomi-es.pelisplusph-v14.109.apk",
+    "apk": "aniyomi-es.pelisplusph-v16.110.apk",
     "lang": "es",
-    "code": 109,
-    "version": "14.109",
+    "code": 110,
+    "version": "16.110",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
