@@ -569,6 +569,25 @@
     "contentWarning": "NSFW"
   },
   {
+    "name": "Aniyomi: NetMovie",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.netmovie",
+    "apk": "aniyomi-all.netmovie-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "NetMovie",
+        "lang": "all",
+        "id": "8915758360368909138",
+        "baseUrl": "https://pc.netmovie.site",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Newgrounds",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.newgrounds",
     "apk": "aniyomi-all.newgrounds-v16.4.apk",
