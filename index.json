@@ -4050,6 +4050,25 @@
     "contentWarning": "MIXED"
   },
   {
+    "name": "Aniyomi: AniBunker",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.anibunker",
+    "apk": "aniyomi-pt.anibunker-v16.2.apk",
+    "lang": "pt-BR",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "AniBunker",
+        "lang": "pt-BR",
+        "id": "8746247752648578761",
+        "baseUrl": "https://www.anibunker.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Anikatsu",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.anikatsu",
     "apk": "aniyomi-pt.anikatsu-v16.7.apk",
