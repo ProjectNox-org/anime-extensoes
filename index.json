@@ -1533,11 +1533,12 @@
   {
     "name": "Aniyomi: AniDB",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anidb",
-    "apk": "aniyomi-en.anidb-v16.22.apk",
+    "apk": "aniyomi-en.anidb-v16.23.apk",
     "lang": "en",
-    "code": 22,
-    "version": "16.22",
+    "code": 23,
+    "version": "16.23",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "AniDB",
@@ -1546,8 +1547,7 @@
         "baseUrl": "https://anilab2.amdapi.click",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: AniHQ",
