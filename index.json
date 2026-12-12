@@ -986,10 +986,10 @@
   {
     "name": "Aniyomi: Anime4up",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.anime4up",
-    "apk": "aniyomi-ar.anime4up-v14.91.apk",
+    "apk": "aniyomi-ar.anime4up-v16.92.apk",
     "lang": "ar",
-    "code": 91,
-    "version": "14.91",
+    "code": 92,
+    "version": "16.92",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
