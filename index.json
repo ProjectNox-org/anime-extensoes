@@ -97,11 +97,12 @@
   {
     "name": "Aniyomi: Google Drive",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.googledrive",
-    "apk": "aniyomi-all.googledrive-v14.24.apk",
+    "apk": "aniyomi-all.googledrive-v16.25.apk",
     "lang": "all",
-    "code": 24,
-    "version": "14.24",
+    "code": 25,
+    "version": "16.25",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "Google Drive",
@@ -110,8 +111,7 @@
         "baseUrl": "https://drive.google.com",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: GoogleDriveIndex",
