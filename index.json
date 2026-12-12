@@ -1081,10 +1081,10 @@
   {
     "name": "Aniyomi: Arab Seed",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.arabseed",
-    "apk": "aniyomi-ar.arabseed-v14.40.apk",
+    "apk": "aniyomi-ar.arabseed-v16.41.apk",
     "lang": "ar",
-    "code": 40,
-    "version": "14.40",
+    "code": 41,
+    "version": "16.41",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1100,11 +1100,12 @@
   {
     "name": "Aniyomi: asia2tv",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.asia2tv",
-    "apk": "aniyomi-ar.asia2tv-v14.48.apk",
+    "apk": "aniyomi-ar.asia2tv-v16.49.apk",
     "lang": "ar",
-    "code": 48,
-    "version": "14.48",
+    "code": 49,
+    "version": "16.49",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "Asia2TV",
@@ -1113,8 +1114,7 @@
         "baseUrl": "https://ww1.asia2tv.pw",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: Cimaleek",
