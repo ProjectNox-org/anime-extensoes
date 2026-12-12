@@ -817,11 +817,12 @@
   {
     "name": "Aniyomi: Subsplease",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.subsplease",
-    "apk": "aniyomi-all.subsplease-v14.9.apk",
+    "apk": "aniyomi-all.subsplease-v16.10.apk",
     "lang": "all",
-    "code": 9,
-    "version": "14.9",
+    "code": 10,
+    "version": "16.10",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "Subsplease",
@@ -831,8 +832,7 @@
         "versionId": 1
       }
     ],
-    "torrent": 1,
-    "contentWarning": "SAFE"
+    "torrent": 1
   },
   {
     "name": "Aniyomi: SupJav",
