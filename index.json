@@ -571,10 +571,10 @@
   {
     "name": "Aniyomi: NetMirror",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
-    "apk": "aniyomi-all.netmirror-v16.1.apk",
+    "apk": "aniyomi-all.netmirror-v16.2.apk",
     "lang": "all",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -582,49 +582,49 @@
         "name": "Netflix",
         "lang": "all",
         "id": "3283448669051288826",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       },
       {
         "name": "Prime Video",
         "lang": "all",
         "id": "3005230886814906489",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       },
       {
         "name": "Hotstar",
         "lang": "all",
         "id": "6987612825125549417",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       },
       {
         "name": "Disney",
         "lang": "all",
         "id": "7603322996207490882",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       },
       {
         "name": "Marvel",
         "lang": "all",
         "id": "2298919224493029286",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       },
       {
         "name": "Star Wars",
         "lang": "all",
         "id": "2941670699342839936",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       },
       {
         "name": "Pixar",
         "lang": "all",
         "id": "8798245974048091402",
-        "baseUrl": "https://net89.cc",
+        "baseUrl": "https://net89.cc/mobile",
         "versionId": 1
       }
     ]
