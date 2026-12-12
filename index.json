@@ -1974,10 +1974,10 @@
   {
     "name": "Aniyomi: Chikianimation",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.chikianimation",
-    "apk": "aniyomi-en.chikianimation-v16.1.apk",
+    "apk": "aniyomi-en.chikianimation-v16.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
