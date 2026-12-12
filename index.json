@@ -632,10 +632,10 @@
   {
     "name": "Aniyomi: NetMovie",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.netmovie",
-    "apk": "aniyomi-all.netmovie-v16.1.apk",
+    "apk": "aniyomi-all.netmovie-v16.2.apk",
     "lang": "all",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1708,10 +1708,10 @@
   {
     "name": "Aniyomi: AnimeHeaven",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animeheaven",
-    "apk": "aniyomi-en.animeheaven-v16.1.apk",
+    "apk": "aniyomi-en.animeheaven-v16.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1822,10 +1822,10 @@
   {
     "name": "Aniyomi: AnimeSuge",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animesuge",
-    "apk": "aniyomi-en.animesuge-v16.12.apk",
+    "apk": "aniyomi-en.animesuge-v16.13.apk",
     "lang": "en",
-    "code": 12,
-    "version": "16.12",
+    "code": 13,
+    "version": "16.13",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
