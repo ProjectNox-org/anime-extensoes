@@ -78,11 +78,12 @@
   {
     "name": "Aniyomi: Debrid Index",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.debridindex",
-    "apk": "aniyomi-all.debridindex-v14.3.apk",
+    "apk": "aniyomi-all.debridindex-v16.4.apk",
     "lang": "all",
-    "code": 3,
-    "version": "14.3",
+    "code": 4,
+    "version": "16.4",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "Debrid Index",
@@ -91,8 +92,7 @@
         "baseUrl": "https://torrentio.strem.fun",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: Google Drive",
@@ -757,10 +757,10 @@
   {
     "name": "Aniyomi: StreamingCommunity",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.streamingcommunity",
-    "apk": "aniyomi-all.streamingcommunity-v14.33.apk",
+    "apk": "aniyomi-all.streamingcommunity-v16.34.apk",
     "lang": "all",
-    "code": 33,
-    "version": "14.33",
+    "code": 34,
+    "version": "16.34",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
