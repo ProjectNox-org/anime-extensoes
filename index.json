@@ -717,11 +717,12 @@
   {
     "name": "Aniyomi: RouVideo",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.rouvideo",
-    "apk": "aniyomi-all.rouvideo-v14.21.apk",
+    "apk": "aniyomi-all.rouvideo-v16.22.apk",
     "lang": "all",
-    "code": 21,
-    "version": "14.21",
+    "code": 22,
+    "version": "16.22",
     "nsfw": 1,
+    "contentWarning": "NSFW",
     "sources": [
       {
         "name": "肉視頻",
@@ -751,8 +752,7 @@
         "baseUrl": "https://rou.video/home",
         "versionId": 1
       }
-    ],
-    "contentWarning": "NSFW"
+    ]
   },
   {
     "name": "Aniyomi: StreamingCommunity",
