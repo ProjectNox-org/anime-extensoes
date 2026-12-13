@@ -1592,6 +1592,25 @@
     "contentWarning": "SAFE"
   },
   {
+    "name": "Aniyomi: AniChan",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.anichan",
+    "apk": "aniyomi-en.anichan-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "AniChan",
+        "lang": "en",
+        "id": "1376941743793088814",
+        "baseUrl": "https://anichan.to",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Anichi",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anichi",
     "apk": "aniyomi-en.anichi-v16.17.apk",
@@ -1820,6 +1839,25 @@
     "contentWarning": "SAFE"
   },
   {
+    "name": "Aniyomi: Animesalt",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animesalt",
+    "apk": "aniyomi-en.animesalt-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "AnimeSalt",
+        "lang": "en",
+        "id": "2506580508258452219",
+        "baseUrl": "https://animesalt.me",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: AnimeSogo",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animesogo",
     "apk": "aniyomi-en.animesogo-v16.16.apk",
@@ -1894,6 +1932,25 @@
       }
     ],
     "contentWarning": "MIXED"
+  },
+  {
+    "name": "Aniyomi: Animostream",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animostream",
+    "apk": "aniyomi-en.animostream-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Animostream",
+        "lang": "en",
+        "id": "4342025866776215131",
+        "baseUrl": "https://www.animostream.xyz",
+        "versionId": 1
+      }
+    ]
   },
   {
     "name": "Aniyomi: AniPM",
@@ -2046,6 +2103,25 @@
       }
     ],
     "contentWarning": "SAFE"
+  },
+  {
+    "name": "Aniyomi: Dramanice",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.dramanice",
+    "apk": "aniyomi-en.dramanice-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Dramanice",
+        "lang": "en",
+        "id": "4845587833704076862",
+        "baseUrl": "https://dramanice.cl",
+        "versionId": 1
+      }
+    ]
   },
   {
     "name": "Aniyomi: FlixHub",
