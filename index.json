@@ -1326,6 +1326,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Fojik",
+    "pkg": "eu.kanade.tachiyomi.animeextension.bn.fojik",
+    "apk": "aniyomi-bn.fojik-v16.1.apk",
+    "lang": "bn",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Fojik",
+        "lang": "bn",
+        "id": "2076164030475023198",
+        "baseUrl": "https://fojik.site",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Bijoy",
     "pkg": "eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy",
     "apk": "aniyomi-bn.jellyfinbijoy-v16.2.apk",
