@@ -1157,21 +1157,21 @@
   {
     "name": "Aniyomi: FASELHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.faselhd",
-    "apk": "aniyomi-ar.faselhd-v14.39.apk",
+    "apk": "aniyomi-ar.faselhd-v16.40.apk",
     "lang": "ar",
-    "code": 39,
-    "version": "14.39",
+    "code": 40,
+    "version": "16.40",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "فاصل اعلاني",
         "lang": "ar",
         "id": "1378291029586884571",
-        "baseUrl": "https://www.faselhds.biz",
+        "baseUrl": "https://www.faselhd.cc",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: Okanime",
