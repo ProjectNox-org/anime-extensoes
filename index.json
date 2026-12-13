@@ -95,6 +95,25 @@
     ]
   },
   {
+    "name": "Aniyomi: 4KHDHub",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
+    "apk": "aniyomi-all.fourkhdhub-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "4KHDHub",
+        "lang": "all",
+        "id": "3182148692117841976",
+        "baseUrl": "https://4khdhub.one",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Google Drive",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.googledrive",
     "apk": "aniyomi-all.googledrive-v16.25.apk",
