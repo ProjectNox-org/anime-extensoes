@@ -3114,10 +3114,10 @@
   {
     "name": "Aniyomi: LaMovie",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.lamovie",
-    "apk": "aniyomi-es.lamovie-v14.39.apk",
+    "apk": "aniyomi-es.lamovie-v16.40.apk",
     "lang": "es",
-    "code": 39,
-    "version": "14.39",
+    "code": 40,
+    "version": "16.40",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
