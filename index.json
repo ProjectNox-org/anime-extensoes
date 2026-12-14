@@ -2525,11 +2525,12 @@
   {
     "name": "Aniyomi: Re:ANIME",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.reanime",
-    "apk": "aniyomi-en.reanime-v16.27.apk",
+    "apk": "aniyomi-en.reanime-v16.28.apk",
     "lang": "en",
-    "code": 27,
-    "version": "16.27",
+    "code": 28,
+    "version": "16.28",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "Re:ANIME",
@@ -2538,8 +2539,7 @@
         "baseUrl": "https://reanime.cz",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: Rule34Video",
