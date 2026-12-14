@@ -1480,11 +1480,12 @@
   {
     "name": "Aniyomi: AniWorld",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.aniworld",
-    "apk": "aniyomi-de.aniworld-v14.51.apk",
+    "apk": "aniyomi-de.aniworld-v16.52.apk",
     "lang": "de",
-    "code": 51,
-    "version": "14.51",
+    "code": 52,
+    "version": "16.52",
     "nsfw": 0,
+    "contentWarning": "SAFE",
     "sources": [
       {
         "name": "AniWorld",
@@ -1493,8 +1494,7 @@
         "baseUrl": "https://aniworld.to",
         "versionId": 1
       }
-    ],
-    "contentWarning": "SAFE"
+    ]
   },
   {
     "name": "Aniyomi: FilmPalast",
