@@ -4128,11 +4128,12 @@
   {
     "name": "Aniyomi: Docchi",
     "pkg": "eu.kanade.tachiyomi.animeextension.pl.docchi",
-    "apk": "aniyomi-pl.docchi-v16.29.apk",
+    "apk": "aniyomi-pl.docchi-v16.31.apk",
     "lang": "pl",
-    "code": 29,
-    "version": "16.29",
+    "code": 31,
+    "version": "16.31",
     "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "Docchi",
@@ -4141,8 +4142,7 @@
         "baseUrl": "https://docchi.pl",
         "versionId": 1
       }
-    ],
-    "contentWarning": "MIXED"
+    ]
   },
   {
     "name": "Aniyomi: OgladajAnime",
