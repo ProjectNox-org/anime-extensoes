@@ -4620,6 +4620,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Atlasanime",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.atlasanime",
+    "apk": "aniyomi-pt.atlasanime-v16.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Atlasanime",
+        "lang": "pt-BR",
+        "id": "763857381018335976",
+        "baseUrl": "https://atlasanime.com.br",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Berry Animes",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.berryanimes",
     "apk": "aniyomi-pt.berryanimes-v16.11.apk",
