@@ -4908,10 +4908,10 @@
   {
     "name": "Aniyomi: Rede Canais",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.redecanais",
-    "apk": "aniyomi-pt.redecanais-v16.5.apk",
+    "apk": "aniyomi-pt.redecanais-v16.6.apk",
     "lang": "pt-BR",
-    "code": 5,
-    "version": "16.5",
+    "code": 6,
+    "version": "16.6",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4919,7 +4919,7 @@
         "name": "Rede Canais",
         "lang": "pt-BR",
         "id": "8004061694306867646",
-        "baseUrl": "https://redecanais.plus",
+        "baseUrl": "https://redecanaisby.cfd",
         "versionId": 1
       }
     ]
