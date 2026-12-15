@@ -4889,10 +4889,10 @@
   {
     "name": "Aniyomi: Pobreflix Irish",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.pobreflixirish",
-    "apk": "aniyomi-pt.pobreflixirish-v16.7.apk",
+    "apk": "aniyomi-pt.pobreflixirish-v16.8.apk",
     "lang": "pt-BR",
-    "code": 7,
-    "version": "16.7",
+    "code": 8,
+    "version": "16.8",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -4900,7 +4900,7 @@
         "name": "Pobreflix Irish",
         "lang": "pt-BR",
         "id": "3697320915322152632",
-        "baseUrl": "https://www.pobreflix.irish",
+        "baseUrl": "https://www.pobreflix.cool",
         "versionId": 1
       }
     ]
