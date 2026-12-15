@@ -4963,20 +4963,20 @@
     "contentWarning": "SAFE"
   },
   {
-    "name": "Aniyomi: SeriesFlixNow",
+    "name": "Aniyomi: SeriesFlix",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.seriesflixnow",
-    "apk": "aniyomi-pt.seriesflixnow-v16.10.apk",
+    "apk": "aniyomi-pt.seriesflixnow-v16.11.apk",
     "lang": "pt-BR",
-    "code": 10,
-    "version": "16.10",
+    "code": 11,
+    "version": "16.11",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
       {
-        "name": "SeriesFlixNow",
+        "name": "SeriesFlix",
         "lang": "pt-BR",
         "id": "6002004489231051515",
-        "baseUrl": "https://www.seriesflixnet.com",
+        "baseUrl": "https://www.seriesflixtube.com",
         "versionId": 1
       }
     ]
