@@ -5058,6 +5058,25 @@
     ]
   },
   {
+    "name": "Aniyomi: StreamBetter",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.streambetter",
+    "apk": "aniyomi-pt.streambetter-v16.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "StreamBetter",
+        "lang": "pt-BR",
+        "id": "4360771133054873328",
+        "baseUrl": "https://streambetter.me",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: SushiAnimes",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.sushianimes",
     "apk": "aniyomi-pt.sushianimes-v16.6.apk",
