@@ -26,7 +26,6 @@
 
 O GitHub bloqueia links que abrem aplicativos diretamente a partir do README. Para adicionar o catálogo com um toque pelo navegador do seu celular Android, acesse a página oficial de instalação:
 
-[**Adicionar catálogo ao Aniyomi pelo portal oficial**](https://projectnox-org.github.io/extensoes/#aniyomi)
 
 Se o aplicativo não abrir automaticamente ou o seu fork não reconhecer o link, use a instalação manual abaixo.
 
@@ -89,7 +88,6 @@ Para migrar para a URL oficial da organização no Aniyomi:
 Encontrou uma extensão fora do ar, erro no player ou quer sugerir uma nova fonte?
 
 - **Central de Pedidos ([`project-nox-requests`](https://github.com/ProjectNox-org/project-nox-requests)):** abrir pedidos de novas extensões e relatar problemas.
-- **Tracker ([Project Nox Tracker](https://projectnox-org.github.io/project-nox-tracker/)):** consultar e acompanhar o status das solicitações.
 
 ## Informações técnicas
 
