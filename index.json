@@ -569,10 +569,10 @@
   {
     "name": "Aniyomi: JavGG",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.javgg",
-    "apk": "aniyomi-all.javgg-v16.30.apk",
+    "apk": "aniyomi-all.javgg-v16.32.apk",
     "lang": "all",
-    "code": 30,
-    "version": "16.30",
+    "code": 32,
+    "version": "16.32",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -588,10 +588,10 @@
   {
     "name": "Aniyomi: Jav Guru",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.javguru",
-    "apk": "aniyomi-all.javguru-v16.55.apk",
+    "apk": "aniyomi-all.javguru-v16.57.apk",
     "lang": "all",
-    "code": 55,
-    "version": "16.55",
+    "code": 57,
+    "version": "16.57",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -2146,10 +2146,10 @@
   {
     "name": "Aniyomi: AnimeKhor",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animekhor",
-    "apk": "aniyomi-en.animekhor-v16.37.apk",
+    "apk": "aniyomi-en.animekhor-v16.39.apk",
     "lang": "en",
-    "code": 37,
-    "version": "16.37",
+    "code": 39,
+    "version": "16.39",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2279,10 +2279,10 @@
   {
     "name": "Aniyomi: AnimeTake",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animetake",
-    "apk": "aniyomi-en.animetake-v16.32.apk",
+    "apk": "aniyomi-en.animetake-v16.34.apk",
     "lang": "en",
-    "code": 32,
-    "version": "16.32",
+    "code": 34,
+    "version": "16.34",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3362,10 +3362,10 @@
   {
     "name": "Aniyomi: AnimeLatinoHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.animelatinohd",
-    "apk": "aniyomi-es.animelatinohd-v16.67.apk",
+    "apk": "aniyomi-es.animelatinohd-v16.68.apk",
     "lang": "es",
-    "code": 67,
-    "version": "16.67",
+    "code": 68,
+    "version": "16.68",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
