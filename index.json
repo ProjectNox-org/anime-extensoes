@@ -1861,10 +1861,10 @@
   {
     "name": "Aniyomi: FilmPalast",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.filmpalast",
-    "apk": "aniyomi-de.filmpalast-v16.35.apk",
+    "apk": "aniyomi-de.filmpalast-v16.36.apk",
     "lang": "de",
-    "code": 35,
-    "version": "16.35",
+    "code": 36,
+    "version": "16.36",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1899,10 +1899,10 @@
   {
     "name": "Aniyomi: Kool",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.kool",
-    "apk": "aniyomi-de.kool-v16.38.apk",
+    "apk": "aniyomi-de.kool-v16.39.apk",
     "lang": "de",
-    "code": 38,
-    "version": "16.38",
+    "code": 39,
+    "version": "16.39",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1918,10 +1918,10 @@
   {
     "name": "Aniyomi: Moflix-Stream",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
-    "apk": "aniyomi-de.moflixstream-v16.40.apk",
+    "apk": "aniyomi-de.moflixstream-v16.41.apk",
     "lang": "de",
-    "code": 40,
-    "version": "16.40",
+    "code": 41,
+    "version": "16.41",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4293,6 +4293,25 @@
         "lang": "fr",
         "id": "7149332646839704216",
         "baseUrl": "https://flemmix.run",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: SubDubAnime",
+    "pkg": "eu.kanade.tachiyomi.animeextension.hi.subdubanime",
+    "apk": "aniyomi-hi.subdubanime-v16.1.apk",
+    "lang": "hi",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "SubDubAnime",
+        "lang": "hi",
+        "id": "7183625824963730809",
+        "baseUrl": "https://www.subdubanime.site",
         "versionId": 1
       }
     ]
