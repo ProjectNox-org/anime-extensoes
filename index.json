@@ -2467,6 +2467,25 @@
     ]
   },
   {
+    "name": "Aniyomi: CinemaCity",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.cinemacity",
+    "apk": "aniyomi-en.cinemacity-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "CinemaCity",
+        "lang": "en",
+        "id": "2484898168102798072",
+        "baseUrl": "https://cinemacity.cc",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: DonghuaStream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.donghuastream",
     "apk": "aniyomi-en.donghuastream-v16.39.apk",
@@ -3552,10 +3571,10 @@
   {
     "name": "Aniyomi: Doramasflix",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.doramasflix",
-    "apk": "aniyomi-es.doramasflix-v16.67.apk",
+    "apk": "aniyomi-es.doramasflix-v16.68.apk",
     "lang": "es",
-    "code": 67,
-    "version": "16.67",
+    "code": 68,
+    "version": "16.68",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
