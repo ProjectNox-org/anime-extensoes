@@ -1310,10 +1310,10 @@
   {
     "name": "Aniyomi: Xnxx",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.xnxx",
-    "apk": "aniyomi-all.xnxx-v16.5.apk",
+    "apk": "aniyomi-all.xnxx-v16.6.apk",
     "lang": "all",
-    "code": 5,
-    "version": "16.5",
+    "code": 6,
+    "version": "16.6",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -1956,10 +1956,10 @@
   {
     "name": "Aniyomi: Serienstream",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.serienstream",
-    "apk": "aniyomi-de.serienstream-v16.42.apk",
+    "apk": "aniyomi-de.serienstream-v16.43.apk",
     "lang": "de",
-    "code": 42,
-    "version": "16.42",
+    "code": 43,
+    "version": "16.43",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3132,6 +3132,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Watchroo",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.watchroo",
+    "apk": "aniyomi-en.watchroo-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Watchroo",
+        "lang": "en",
+        "id": "56571030545639789",
+        "baseUrl": "https://watchroo.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: WcoAnimeDub",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoanimedub",
     "apk": "aniyomi-en.wcoanimedub-v16.18.apk",
@@ -3260,6 +3279,25 @@
         "lang": "en",
         "id": "3262358113047577744",
         "baseUrl": "https://xanime.me",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: ZinkMovies",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.zinkmovies",
+    "apk": "aniyomi-en.zinkmovies-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "ZinkMovies",
+        "lang": "en",
+        "id": "5650261970936112162",
+        "baseUrl": "https://new3.zinkmovies.casa",
         "versionId": 1
       }
     ]
