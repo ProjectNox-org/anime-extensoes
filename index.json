@@ -1329,10 +1329,10 @@
   {
     "name": "Aniyomi: Xvideos",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.xvideos",
-    "apk": "aniyomi-all.xvideos-v16.5.apk",
+    "apk": "aniyomi-all.xvideos-v16.6.apk",
     "lang": "all",
-    "code": 5,
-    "version": "16.5",
+    "code": 6,
+    "version": "16.6",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -1709,10 +1709,10 @@
   {
     "name": "Aniyomi: Fojik",
     "pkg": "eu.kanade.tachiyomi.animeextension.bn.fojik",
-    "apk": "aniyomi-bn.fojik-v16.1.apk",
+    "apk": "aniyomi-bn.fojik-v16.2.apk",
     "lang": "bn",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2695,12 +2695,31 @@
     ]
   },
   {
+    "name": "Aniyomi: JPFilms",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.jpfilms",
+    "apk": "aniyomi-en.jpfilms-v16.7.apk",
+    "lang": "en",
+    "code": 7,
+    "version": "16.7",
+    "nsfw": 1,
+    "contentWarning": "NSFW",
+    "sources": [
+      {
+        "name": "JPFilms",
+        "lang": "en",
+        "id": "865558085806297637",
+        "baseUrl": "https://kodasusaka.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Kayoanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.kayoanime",
-    "apk": "aniyomi-en.kayoanime-v16.17.apk",
+    "apk": "aniyomi-en.kayoanime-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "16.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2906,10 +2925,10 @@
   {
     "name": "Aniyomi: My Running Man",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.myrunningman",
-    "apk": "aniyomi-en.myrunningman-v16.18.apk",
+    "apk": "aniyomi-en.myrunningman-v16.19.apk",
     "lang": "en",
-    "code": 18,
-    "version": "16.18",
+    "code": 19,
+    "version": "16.19",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
