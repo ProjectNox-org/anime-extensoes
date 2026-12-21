@@ -3647,10 +3647,10 @@
   {
     "name": "Aniyomi: Gnula",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.gnula",
-    "apk": "aniyomi-es.gnula-v16.66.apk",
+    "apk": "aniyomi-es.gnula-v16.67.apk",
     "lang": "es",
-    "code": 66,
-    "version": "16.66",
+    "code": 67,
+    "version": "16.67",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
