@@ -3419,10 +3419,10 @@
   {
     "name": "Aniyomi: AsiaLiveAction",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.asialiveaction",
-    "apk": "aniyomi-es.asialiveaction-v16.65.apk",
+    "apk": "aniyomi-es.asialiveaction-v16.66.apk",
     "lang": "es",
-    "code": 65,
-    "version": "16.65",
+    "code": 66,
+    "version": "16.66",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
