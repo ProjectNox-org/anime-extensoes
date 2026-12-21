@@ -3666,10 +3666,10 @@
   {
     "name": "Aniyomi: Hackstore",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.hackstore",
-    "apk": "aniyomi-es.hackstore-v16.56.apk",
+    "apk": "aniyomi-es.hackstore-v16.57.apk",
     "lang": "es",
-    "code": 56,
-    "version": "16.56",
+    "code": 57,
+    "version": "16.57",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3685,10 +3685,10 @@
   {
     "name": "Aniyomi: Hentaijk",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaijk",
-    "apk": "aniyomi-es.hentaijk-v16.28.apk",
+    "apk": "aniyomi-es.hentaijk-v16.29.apk",
     "lang": "es",
-    "code": 28,
-    "version": "16.28",
+    "code": 29,
+    "version": "16.29",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
