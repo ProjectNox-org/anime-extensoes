@@ -4889,10 +4889,10 @@
   {
     "name": "Aniyomi: Animes HD",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animeshd",
-    "apk": "aniyomi-pt.animeshd-v16.5.apk",
+    "apk": "aniyomi-pt.animeshd-v16.6.apk",
     "lang": "pt-BR",
-    "code": 5,
-    "version": "16.5",
+    "code": 6,
+    "version": "16.6",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5022,10 +5022,10 @@
   {
     "name": "Aniyomi: AnimeXHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animexhd",
-    "apk": "aniyomi-pt.animexhd-v16.9.apk",
+    "apk": "aniyomi-pt.animexhd-v16.10.apk",
     "lang": "pt-BR",
-    "code": 9,
-    "version": "16.9",
+    "code": 10,
+    "version": "16.10",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
