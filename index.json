@@ -3476,10 +3476,10 @@
   {
     "name": "Aniyomi: Cine24h",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.cine24h",
-    "apk": "aniyomi-es.cine24h-v16.38.apk",
+    "apk": "aniyomi-es.cine24h-v16.39.apk",
     "lang": "es",
-    "code": 38,
-    "version": "16.38",
+    "code": 39,
+    "version": "16.39",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3607,12 +3607,12 @@
     ]
   },
   {
-    "name": "Aniyomi: EnNovelas (Dead)",
+    "name": "Aniyomi: EnNovelas",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.ennovelas",
-    "apk": "aniyomi-es.ennovelas-v16.30.apk",
+    "apk": "aniyomi-es.ennovelas-v16.31.apk",
     "lang": "es",
-    "code": 30,
-    "version": "16.30",
+    "code": 31,
+    "version": "16.31",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
