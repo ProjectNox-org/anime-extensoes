@@ -3856,10 +3856,10 @@
   {
     "name": "Aniyomi: LocoPelis",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.locopelis",
-    "apk": "aniyomi-es.locopelis-v16.52.apk",
+    "apk": "aniyomi-es.locopelis-v16.53.apk",
     "lang": "es",
-    "code": 52,
-    "version": "16.52",
+    "code": 53,
+    "version": "16.53",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3989,10 +3989,10 @@
   {
     "name": "Aniyomi: PelisPlusHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
-    "apk": "aniyomi-es.pelisplushd-v16.112.apk",
+    "apk": "aniyomi-es.pelisplushd-v16.113.apk",
     "lang": "es",
-    "code": 112,
-    "version": "16.112",
+    "code": 113,
+    "version": "16.113",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4008,10 +4008,10 @@
   {
     "name": "Aniyomi: PelisPlusPh",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
-    "apk": "aniyomi-es.pelisplusph-v16.113.apk",
+    "apk": "aniyomi-es.pelisplusph-v16.114.apk",
     "lang": "es",
-    "code": 113,
-    "version": "16.113",
+    "code": 114,
+    "version": "16.114",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
