@@ -1918,10 +1918,10 @@
   {
     "name": "Aniyomi: Moflix-Stream",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
-    "apk": "aniyomi-de.moflixstream-v16.42.apk",
+    "apk": "aniyomi-de.moflixstream-v16.43.apk",
     "lang": "de",
-    "code": 42,
-    "version": "16.42",
+    "code": 43,
+    "version": "16.43",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
