@@ -21,10 +21,10 @@
   {
     "name": "Aniyomi: AnimeXin",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.animexin",
-    "apk": "aniyomi-all.animexin-v16.41.apk",
+    "apk": "aniyomi-all.animexin-v16.43.apk",
     "lang": "all",
-    "code": 41,
-    "version": "16.41",
+    "code": 43,
+    "version": "16.43",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -421,10 +421,10 @@
   {
     "name": "Aniyomi: ChineseAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.chineseanime",
-    "apk": "aniyomi-all.chineseanime-v16.46.apk",
+    "apk": "aniyomi-all.chineseanime-v16.47.apk",
     "lang": "all",
-    "code": 46,
-    "version": "16.46",
+    "code": 47,
+    "version": "16.47",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -459,10 +459,10 @@
   {
     "name": "Aniyomi: 4KHDHub",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
-    "apk": "aniyomi-all.fourkhdhub-v16.4.apk",
+    "apk": "aniyomi-all.fourkhdhub-v16.5.apk",
     "lang": "all",
-    "code": 4,
-    "version": "16.4",
+    "code": 5,
+    "version": "16.5",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -478,10 +478,10 @@
   {
     "name": "Aniyomi: Google Drive",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.googledrive",
-    "apk": "aniyomi-all.googledrive-v16.25.apk",
+    "apk": "aniyomi-all.googledrive-v16.27.apk",
     "lang": "all",
-    "code": 25,
-    "version": "16.25",
+    "code": 27,
+    "version": "16.27",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -569,10 +569,10 @@
   {
     "name": "Aniyomi: JavGG",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.javgg",
-    "apk": "aniyomi-all.javgg-v16.34.apk",
+    "apk": "aniyomi-all.javgg-v16.35.apk",
     "lang": "all",
-    "code": 34,
-    "version": "16.34",
+    "code": 35,
+    "version": "16.35",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -588,10 +588,10 @@
   {
     "name": "Aniyomi: Jav Guru",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.javguru",
-    "apk": "aniyomi-all.javguru-v16.59.apk",
+    "apk": "aniyomi-all.javguru-v16.60.apk",
     "lang": "all",
-    "code": 59,
-    "version": "16.59",
+    "code": 60,
+    "version": "16.60",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -607,10 +607,10 @@
   {
     "name": "Aniyomi: Jellyfin",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.jellyfin",
-    "apk": "aniyomi-all.jellyfin-v16.34.apk",
+    "apk": "aniyomi-all.jellyfin-v16.35.apk",
     "lang": "all",
-    "code": 34,
-    "version": "16.34",
+    "code": 35,
+    "version": "16.35",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -659,10 +659,10 @@
   {
     "name": "Aniyomi: LMAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.lmanime",
-    "apk": "aniyomi-all.lmanime-v16.41.apk",
+    "apk": "aniyomi-all.lmanime-v16.42.apk",
     "lang": "all",
-    "code": 41,
-    "version": "16.41",
+    "code": 42,
+    "version": "16.42",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1367,10 +1367,10 @@
   {
     "name": "Aniyomi: Anime4up",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.anime4up",
-    "apk": "aniyomi-ar.anime4up-v16.96.apk",
+    "apk": "aniyomi-ar.anime4up-v16.98.apk",
     "lang": "ar",
-    "code": 96,
-    "version": "16.96",
+    "code": 98,
+    "version": "16.98",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1424,10 +1424,10 @@
   {
     "name": "Aniyomi: Animerco",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.animerco",
-    "apk": "aniyomi-ar.animerco-v16.75.apk",
+    "apk": "aniyomi-ar.animerco-v16.77.apk",
     "lang": "ar",
-    "code": 75,
-    "version": "16.75",
+    "code": 77,
+    "version": "16.77",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1519,10 +1519,10 @@
   {
     "name": "Aniyomi: Egy Dead",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.egydead",
-    "apk": "aniyomi-ar.egydead-v16.43.apk",
+    "apk": "aniyomi-ar.egydead-v16.44.apk",
     "lang": "ar",
-    "code": 43,
-    "version": "16.43",
+    "code": 44,
+    "version": "16.44",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1595,10 +1595,10 @@
   {
     "name": "Aniyomi: WIT ANIME",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.witanime",
-    "apk": "aniyomi-ar.witanime-v16.77.apk",
+    "apk": "aniyomi-ar.witanime-v16.78.apk",
     "lang": "ar",
-    "code": 77,
-    "version": "16.77",
+    "code": 78,
+    "version": "16.78",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2146,10 +2146,10 @@
   {
     "name": "Aniyomi: AnimeKhor",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animekhor",
-    "apk": "aniyomi-en.animekhor-v16.43.apk",
+    "apk": "aniyomi-en.animekhor-v16.44.apk",
     "lang": "en",
-    "code": 43,
-    "version": "16.43",
+    "code": 44,
+    "version": "16.44",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2334,6 +2334,25 @@
     ]
   },
   {
+    "name": "Aniyomi: ANIMOTVSLASH",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animotvslash",
+    "apk": "aniyomi-en.animotvslash-v16.11.apk",
+    "lang": "en",
+    "code": 11,
+    "version": "16.11",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "ANIMOTVSLASH",
+        "lang": "en",
+        "id": "3112498618371890109",
+        "baseUrl": "https://animotvslash.org",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: AniSnatch",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anisnatch",
     "apk": "aniyomi-en.anisnatch-v16.1.apk",
@@ -2374,10 +2393,10 @@
   {
     "name": "Aniyomi: AsiaFlix",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.asiaflix",
-    "apk": "aniyomi-en.asiaflix-v16.45.apk",
+    "apk": "aniyomi-en.asiaflix-v16.46.apk",
     "lang": "en",
-    "code": 45,
-    "version": "16.45",
+    "code": 46,
+    "version": "16.46",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2450,10 +2469,10 @@
   {
     "name": "Aniyomi: Chikianimation",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.chikianimation",
-    "apk": "aniyomi-en.chikianimation-v16.2.apk",
+    "apk": "aniyomi-en.chikianimation-v16.3.apk",
     "lang": "en",
-    "code": 2,
-    "version": "16.2",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2469,10 +2488,10 @@
   {
     "name": "Aniyomi: Cinejoy",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.cinejoy",
-    "apk": "aniyomi-en.cinejoy-v16.10.apk",
+    "apk": "aniyomi-en.cinejoy-v16.11.apk",
     "lang": "en",
-    "code": 10,
-    "version": "16.10",
+    "code": 11,
+    "version": "16.11",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -2507,10 +2526,10 @@
   {
     "name": "Aniyomi: DonghuaStream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.donghuastream",
-    "apk": "aniyomi-en.donghuastream-v16.39.apk",
+    "apk": "aniyomi-en.donghuastream-v16.40.apk",
     "lang": "en",
-    "code": 39,
-    "version": "16.39",
+    "code": 40,
+    "version": "16.40",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2564,10 +2583,10 @@
   {
     "name": "Aniyomi: FboxTV",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.fboxtv",
-    "apk": "aniyomi-en.fboxtv-v16.1.apk",
+    "apk": "aniyomi-en.fboxtv-v16.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2595,6 +2614,25 @@
         "lang": "en",
         "id": "5264620024545157065",
         "baseUrl": "https://flixhub.net",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Fullraces",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.fullraces",
+    "apk": "aniyomi-en.fullraces-v16.2.apk",
+    "lang": "en",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Fullraces",
+        "lang": "en",
+        "id": "4588571202311546505",
+        "baseUrl": "https://fullraces.com",
         "versionId": 1
       }
     ]
@@ -2659,10 +2697,10 @@
   {
     "name": "Aniyomi: HentaiHaven",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
-    "apk": "aniyomi-en.hentaihaven-v16.16.apk",
+    "apk": "aniyomi-en.hentaihaven-v16.17.apk",
     "lang": "en",
-    "code": 16,
-    "version": "16.16",
+    "code": 17,
+    "version": "16.17",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -2754,10 +2792,10 @@
   {
     "name": "Aniyomi: Kayoanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.kayoanime",
-    "apk": "aniyomi-en.kayoanime-v16.18.apk",
+    "apk": "aniyomi-en.kayoanime-v16.20.apk",
     "lang": "en",
-    "code": 18,
-    "version": "16.18",
+    "code": 20,
+    "version": "16.20",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2849,10 +2887,10 @@
   {
     "name": "Aniyomi: LuciferDonghua",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.luciferdonghua",
-    "apk": "aniyomi-en.luciferdonghua-v16.34.apk",
+    "apk": "aniyomi-en.luciferdonghua-v16.35.apk",
     "lang": "en",
-    "code": 34,
-    "version": "16.34",
+    "code": 35,
+    "version": "16.35",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -2944,10 +2982,10 @@
   {
     "name": "Aniyomi: Myasiantv",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.myasiantv",
-    "apk": "aniyomi-en.myasiantv-v16.2.apk",
+    "apk": "aniyomi-en.myasiantv-v16.3.apk",
     "lang": "en",
-    "code": 2,
-    "version": "16.2",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3189,6 +3227,25 @@
     ]
   },
   {
+    "name": "Aniyomi: WatchAnimeZ",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.watchanimez",
+    "apk": "aniyomi-en.watchanimez-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "WatchAnimeZ",
+        "lang": "en",
+        "id": "5721624271368055797",
+        "baseUrl": "https://watchanimez.me",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Watchroo",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.watchroo",
     "apk": "aniyomi-en.watchroo-v16.1.apk",
@@ -3362,10 +3419,10 @@
   {
     "name": "Aniyomi: AnimeAv1",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.animeav1",
-    "apk": "aniyomi-es.animeav1-v16.23.apk",
+    "apk": "aniyomi-es.animeav1-v16.24.apk",
     "lang": "es",
-    "code": 23,
-    "version": "16.23",
+    "code": 24,
+    "version": "16.24",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3381,10 +3438,10 @@
   {
     "name": "Aniyomi: Animejl",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.animejl",
-    "apk": "aniyomi-es.animejl-v16.40.apk",
+    "apk": "aniyomi-es.animejl-v16.41.apk",
     "lang": "es",
-    "code": 40,
-    "version": "16.40",
+    "code": 41,
+    "version": "16.41",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -3438,10 +3495,10 @@
   {
     "name": "Aniyomi: AsiaLiveAction",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.asialiveaction",
-    "apk": "aniyomi-es.asialiveaction-v16.68.apk",
+    "apk": "aniyomi-es.asialiveaction-v16.69.apk",
     "lang": "es",
-    "code": 68,
-    "version": "16.68",
+    "code": 69,
+    "version": "16.69",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3514,10 +3571,10 @@
   {
     "name": "Aniyomi: CineCalidad",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.cinecalidad",
-    "apk": "aniyomi-es.cinecalidad-v16.57.apk",
+    "apk": "aniyomi-es.cinecalidad-v16.58.apk",
     "lang": "es",
-    "code": 57,
-    "version": "16.57",
+    "code": 58,
+    "version": "16.58",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3571,10 +3628,10 @@
   {
     "name": "Aniyomi: DeTodoPeliculas",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.detodopeliculas",
-    "apk": "aniyomi-es.detodopeliculas-v16.37.apk",
+    "apk": "aniyomi-es.detodopeliculas-v16.38.apk",
     "lang": "es",
-    "code": 37,
-    "version": "16.37",
+    "code": 38,
+    "version": "16.38",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3590,10 +3647,10 @@
   {
     "name": "Aniyomi: Doramasflix",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.doramasflix",
-    "apk": "aniyomi-es.doramasflix-v16.72.apk",
+    "apk": "aniyomi-es.doramasflix-v16.73.apk",
     "lang": "es",
-    "code": 72,
-    "version": "16.72",
+    "code": 73,
+    "version": "16.73",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3628,10 +3685,10 @@
   {
     "name": "Aniyomi: EnNovelas",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.ennovelas",
-    "apk": "aniyomi-es.ennovelas-v16.31.apk",
+    "apk": "aniyomi-es.ennovelas-v16.32.apk",
     "lang": "es",
-    "code": 31,
-    "version": "16.31",
+    "code": 32,
+    "version": "16.32",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3647,10 +3704,10 @@
   {
     "name": "Aniyomi: FlixLatam",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.flixlatam",
-    "apk": "aniyomi-es.flixlatam-v16.46.apk",
+    "apk": "aniyomi-es.flixlatam-v16.47.apk",
     "lang": "es",
-    "code": 46,
-    "version": "16.46",
+    "code": 47,
+    "version": "16.47",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3666,10 +3723,10 @@
   {
     "name": "Aniyomi: Gnula",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.gnula",
-    "apk": "aniyomi-es.gnula-v16.69.apk",
+    "apk": "aniyomi-es.gnula-v16.70.apk",
     "lang": "es",
-    "code": 69,
-    "version": "16.69",
+    "code": 70,
+    "version": "16.70",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3723,10 +3780,10 @@
   {
     "name": "Aniyomi: Hentaila",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaila",
-    "apk": "aniyomi-es.hentaila-v16.62.apk",
+    "apk": "aniyomi-es.hentaila-v16.63.apk",
     "lang": "es",
-    "code": 62,
-    "version": "16.62",
+    "code": 63,
+    "version": "16.63",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -3742,10 +3799,10 @@
   {
     "name": "Aniyomi: HentaiTk",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaitk",
-    "apk": "aniyomi-es.hentaitk-v16.41.apk",
+    "apk": "aniyomi-es.hentaitk-v16.42.apk",
     "lang": "es",
-    "code": 41,
-    "version": "16.41",
+    "code": 42,
+    "version": "16.42",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -3761,10 +3818,10 @@
   {
     "name": "Aniyomi: Jkanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.jkanime",
-    "apk": "aniyomi-es.jkanime-v16.69.apk",
+    "apk": "aniyomi-es.jkanime-v16.70.apk",
     "lang": "es",
-    "code": 69,
-    "version": "16.69",
+    "code": 70,
+    "version": "16.70",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3799,10 +3856,10 @@
   {
     "name": "Aniyomi: LACartoons",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.lacartoons",
-    "apk": "aniyomi-es.lacartoons-v16.40.apk",
+    "apk": "aniyomi-es.lacartoons-v16.41.apk",
     "lang": "es",
-    "code": 40,
-    "version": "16.40",
+    "code": 41,
+    "version": "16.41",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3818,10 +3875,10 @@
   {
     "name": "Aniyomi: LaMovie",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.lamovie",
-    "apk": "aniyomi-es.lamovie-v16.46.apk",
+    "apk": "aniyomi-es.lamovie-v16.47.apk",
     "lang": "es",
-    "code": 46,
-    "version": "16.46",
+    "code": 47,
+    "version": "16.47",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3875,10 +3932,10 @@
   {
     "name": "Aniyomi: LocoPelis",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.locopelis",
-    "apk": "aniyomi-es.locopelis-v16.54.apk",
+    "apk": "aniyomi-es.locopelis-v16.55.apk",
     "lang": "es",
-    "code": 54,
-    "version": "16.54",
+    "code": 55,
+    "version": "16.55",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -3913,12 +3970,12 @@
   {
     "name": "Aniyomi: MhdFlix",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.mhdflix",
-    "apk": "aniyomi-es.mhdflix-v16.41.apk",
+    "apk": "aniyomi-es.mhdflix-v16.42.apk",
     "lang": "es",
-    "code": 41,
-    "version": "16.41",
-    "nsfw": 0,
-    "contentWarning": "SAFE",
+    "code": 42,
+    "version": "16.42",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
     "sources": [
       {
         "name": "MhdFlix",
@@ -3951,10 +4008,10 @@
   {
     "name": "Aniyomi: MundoDonghua",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.mundodonghua",
-    "apk": "aniyomi-es.mundodonghua-v16.62.apk",
+    "apk": "aniyomi-es.mundodonghua-v16.63.apk",
     "lang": "es",
-    "code": 62,
-    "version": "16.62",
+    "code": 63,
+    "version": "16.63",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3970,10 +4027,10 @@
   {
     "name": "Aniyomi: Pandrama",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pandrama",
-    "apk": "aniyomi-es.pandrama-v16.20.apk",
+    "apk": "aniyomi-es.pandrama-v16.21.apk",
     "lang": "es",
-    "code": 20,
-    "version": "16.20",
+    "code": 21,
+    "version": "16.21",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3989,10 +4046,10 @@
   {
     "name": "Aniyomi: PelisForte",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisforte",
-    "apk": "aniyomi-es.pelisforte-v16.71.apk",
+    "apk": "aniyomi-es.pelisforte-v16.72.apk",
     "lang": "es",
-    "code": 71,
-    "version": "16.71",
+    "code": 72,
+    "version": "16.72",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4008,10 +4065,10 @@
   {
     "name": "Aniyomi: PelisPlusHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
-    "apk": "aniyomi-es.pelisplushd-v16.114.apk",
+    "apk": "aniyomi-es.pelisplushd-v16.115.apk",
     "lang": "es",
-    "code": 114,
-    "version": "16.114",
+    "code": 115,
+    "version": "16.115",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4027,10 +4084,10 @@
   {
     "name": "Aniyomi: PelisPlusPh",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
-    "apk": "aniyomi-es.pelisplusph-v16.115.apk",
+    "apk": "aniyomi-es.pelisplusph-v16.116.apk",
     "lang": "es",
-    "code": 115,
-    "version": "16.115",
+    "code": 116,
+    "version": "16.116",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4046,10 +4103,10 @@
   {
     "name": "Aniyomi: Samato's Den: Videos",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.samatodenvideos",
-    "apk": "aniyomi-es.samatodenvideos-v16.3.apk",
+    "apk": "aniyomi-es.samatodenvideos-v16.5.apk",
     "lang": "es",
-    "code": 3,
-    "version": "16.3",
+    "code": 5,
+    "version": "16.5",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -4065,10 +4122,10 @@
   {
     "name": "Aniyomi: SeriesKao",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.serieskao",
-    "apk": "aniyomi-es.serieskao-v16.43.apk",
+    "apk": "aniyomi-es.serieskao-v16.44.apk",
     "lang": "es",
-    "code": 43,
-    "version": "16.43",
+    "code": 44,
+    "version": "16.44",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4084,10 +4141,10 @@
   {
     "name": "Aniyomi: SoloLatino",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.sololatino",
-    "apk": "aniyomi-es.sololatino-v16.44.apk",
+    "apk": "aniyomi-es.sololatino-v16.45.apk",
     "lang": "es",
-    "code": 44,
-    "version": "16.44",
+    "code": 45,
+    "version": "16.45",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4148,10 +4205,10 @@
   {
     "name": "Aniyomi: VerAni.me",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.veranime",
-    "apk": "aniyomi-es.veranime-v16.21.apk",
+    "apk": "aniyomi-es.veranime-v16.22.apk",
     "lang": "es",
-    "code": 21,
-    "version": "16.21",
+    "code": 22,
+    "version": "16.22",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4167,10 +4224,10 @@
   {
     "name": "Aniyomi: VerAnimes",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.veranimes",
-    "apk": "aniyomi-es.veranimes-v16.38.apk",
+    "apk": "aniyomi-es.veranimes-v16.39.apk",
     "lang": "es",
-    "code": 38,
-    "version": "16.38",
+    "code": 39,
+    "version": "16.39",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4186,10 +4243,10 @@
   {
     "name": "Aniyomi: VerPelisTop",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.verpelistop",
-    "apk": "aniyomi-es.verpelistop-v16.29.apk",
+    "apk": "aniyomi-es.verpelistop-v16.30.apk",
     "lang": "es",
-    "code": 29,
-    "version": "16.29",
+    "code": 30,
+    "version": "16.30",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4205,10 +4262,10 @@
   {
     "name": "Aniyomi: Zonaleros",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.zonaleros",
-    "apk": "aniyomi-es.zonaleros-v16.37.apk",
+    "apk": "aniyomi-es.zonaleros-v16.38.apk",
     "lang": "es",
-    "code": 37,
-    "version": "16.37",
+    "code": 38,
+    "version": "16.38",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4224,10 +4281,10 @@
   {
     "name": "Aniyomi: Anime-Sama",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.animesama",
-    "apk": "aniyomi-fr.animesama-v16.47.apk",
+    "apk": "aniyomi-fr.animesama-v16.48.apk",
     "lang": "fr",
-    "code": 47,
-    "version": "16.47",
+    "code": 48,
+    "version": "16.48",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4243,10 +4300,10 @@
   {
     "name": "Aniyomi: FRAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.franime",
-    "apk": "aniyomi-fr.franime-v16.42.apk",
+    "apk": "aniyomi-fr.franime-v16.43.apk",
     "lang": "fr",
-    "code": 42,
-    "version": "16.42",
+    "code": 43,
+    "version": "16.43",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -4262,10 +4319,10 @@
   {
     "name": "Aniyomi: French Anime",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.frenchanime",
-    "apk": "aniyomi-fr.frenchanime-v16.48.apk",
+    "apk": "aniyomi-fr.frenchanime-v16.49.apk",
     "lang": "fr",
-    "code": 48,
-    "version": "16.48",
+    "code": 49,
+    "version": "16.49",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4281,10 +4338,10 @@
   {
     "name": "Aniyomi: HDS",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.hds",
-    "apk": "aniyomi-fr.hds-v16.31.apk",
+    "apk": "aniyomi-fr.hds-v16.32.apk",
     "lang": "fr",
-    "code": 31,
-    "version": "16.31",
+    "code": 32,
+    "version": "16.32",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4338,10 +4395,10 @@
   {
     "name": "Aniyomi: Voiranime",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.voiranime",
-    "apk": "aniyomi-fr.voiranime-v16.16.apk",
+    "apk": "aniyomi-fr.voiranime-v16.17.apk",
     "lang": "fr",
-    "code": 16,
-    "version": "16.16",
+    "code": 17,
+    "version": "16.17",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -4376,10 +4433,10 @@
   {
     "name": "Aniyomi: Wiflix",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.wiflix",
-    "apk": "aniyomi-fr.wiflix-v16.45.apk",
+    "apk": "aniyomi-fr.wiflix-v16.46.apk",
     "lang": "fr",
-    "code": 45,
-    "version": "16.45",
+    "code": 46,
+    "version": "16.46",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4414,10 +4471,10 @@
   {
     "name": "Aniyomi: DesiDubAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.hi.desidubanime",
-    "apk": "aniyomi-hi.desidubanime-v16.1.apk",
+    "apk": "aniyomi-hi.desidubanime-v16.2.apk",
     "lang": "hi",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4509,10 +4566,10 @@
   {
     "name": "Aniyomi: AnimeIndo",
     "pkg": "eu.kanade.tachiyomi.animeextension.id.animeindo",
-    "apk": "aniyomi-id.animeindo-v16.42.apk",
+    "apk": "aniyomi-id.animeindo-v16.43.apk",
     "lang": "id",
-    "code": 42,
-    "version": "16.42",
+    "code": 43,
+    "version": "16.43",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4566,10 +4623,10 @@
   {
     "name": "Aniyomi: MiniOppai",
     "pkg": "eu.kanade.tachiyomi.animeextension.id.minioppai",
-    "apk": "aniyomi-id.minioppai-v16.23.apk",
+    "apk": "aniyomi-id.minioppai-v16.25.apk",
     "lang": "id",
-    "code": 23,
-    "version": "16.23",
+    "code": 25,
+    "version": "16.25",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -4604,10 +4661,10 @@
   {
     "name": "Aniyomi: Oploverz",
     "pkg": "eu.kanade.tachiyomi.animeextension.id.oploverz",
-    "apk": "aniyomi-id.oploverz-v16.37.apk",
+    "apk": "aniyomi-id.oploverz-v16.38.apk",
     "lang": "id",
-    "code": 37,
-    "version": "16.37",
+    "code": 38,
+    "version": "16.38",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4623,10 +4680,10 @@
   {
     "name": "Aniyomi: OtakuDesu",
     "pkg": "eu.kanade.tachiyomi.animeextension.id.otakudesu",
-    "apk": "aniyomi-id.otakudesu-v16.55.apk",
+    "apk": "aniyomi-id.otakudesu-v16.56.apk",
     "lang": "id",
-    "code": 55,
-    "version": "16.55",
+    "code": 56,
+    "version": "16.56",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4699,10 +4756,10 @@
   {
     "name": "Aniyomi: ANIMEWORLD.tv",
     "pkg": "eu.kanade.tachiyomi.animeextension.it.animeworld",
-    "apk": "aniyomi-it.animeworld-v16.74.apk",
+    "apk": "aniyomi-it.animeworld-v16.75.apk",
     "lang": "it",
-    "code": 74,
-    "version": "16.74",
+    "code": 75,
+    "version": "16.75",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4794,10 +4851,10 @@
   {
     "name": "Aniyomi: Aniweek",
     "pkg": "eu.kanade.tachiyomi.animeextension.ko.aniweek",
-    "apk": "aniyomi-ko.aniweek-v16.27.apk",
+    "apk": "aniyomi-ko.aniweek-v16.28.apk",
     "lang": "ko",
-    "code": 27,
-    "version": "16.27",
+    "code": 28,
+    "version": "16.28",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -4813,10 +4870,10 @@
   {
     "name": "Aniyomi: Docchi",
     "pkg": "eu.kanade.tachiyomi.animeextension.pl.docchi",
-    "apk": "aniyomi-pl.docchi-v16.37.apk",
+    "apk": "aniyomi-pl.docchi-v16.39.apk",
     "lang": "pl",
-    "code": 37,
-    "version": "16.37",
+    "code": 39,
+    "version": "16.39",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -4851,10 +4908,10 @@
   {
     "name": "Aniyomi: AniBunker",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.anibunker",
-    "apk": "aniyomi-pt.anibunker-v16.2.apk",
+    "apk": "aniyomi-pt.anibunker-v16.3.apk",
     "lang": "pt-BR",
-    "code": 2,
-    "version": "16.2",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -5441,10 +5498,10 @@
   {
     "name": "Aniyomi: Doramogo",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.doramogo",
-    "apk": "aniyomi-pt.doramogo-v16.24.apk",
+    "apk": "aniyomi-pt.doramogo-v16.27.apk",
     "lang": "pt-BR",
-    "code": 24,
-    "version": "16.24",
+    "code": 27,
+    "version": "16.27",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5555,10 +5612,10 @@
   {
     "name": "Aniyomi: New Reiwa",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.newreiwa",
-    "apk": "aniyomi-pt.newreiwa-v16.5.apk",
+    "apk": "aniyomi-pt.newreiwa-v16.6.apk",
     "lang": "pt-BR",
-    "code": 5,
-    "version": "16.5",
+    "code": 6,
+    "version": "16.6",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5574,10 +5631,10 @@
   {
     "name": "Aniyomi: Pi Fansubs",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.pifansubs",
-    "apk": "aniyomi-pt.pifansubs-v16.46.apk",
+    "apk": "aniyomi-pt.pifansubs-v16.47.apk",
     "lang": "pt-BR",
-    "code": 46,
-    "version": "16.46",
+    "code": 47,
+    "version": "16.47",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -5942,10 +5999,10 @@
   {
     "name": "Aniyomi: YummyAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.ru.yummyanime",
-    "apk": "aniyomi-ru.yummyanime-v16.12.apk",
+    "apk": "aniyomi-ru.yummyanime-v16.13.apk",
     "lang": "ru",
-    "code": 12,
-    "version": "16.12",
+    "code": 13,
+    "version": "16.13",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5961,10 +6018,10 @@
   {
     "name": "Aniyomi: AnimeBalkan",
     "pkg": "eu.kanade.tachiyomi.animeextension.sr.animebalkan",
-    "apk": "aniyomi-sr.animebalkan-v16.26.apk",
+    "apk": "aniyomi-sr.animebalkan-v16.27.apk",
     "lang": "sr",
-    "code": 26,
-    "version": "16.26",
+    "code": 27,
+    "version": "16.27",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5999,10 +6056,10 @@
   {
     "name": "Aniyomi: Animeler",
     "pkg": "eu.kanade.tachiyomi.animeextension.tr.animeler",
-    "apk": "aniyomi-tr.animeler-v16.50.apk",
+    "apk": "aniyomi-tr.animeler-v16.52.apk",
     "lang": "tr",
-    "code": 50,
-    "version": "16.50",
+    "code": 52,
+    "version": "16.52",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -6018,10 +6075,10 @@
   {
     "name": "Aniyomi: Anizm",
     "pkg": "eu.kanade.tachiyomi.animeextension.tr.anizm",
-    "apk": "aniyomi-tr.anizm-v16.63.apk",
+    "apk": "aniyomi-tr.anizm-v16.65.apk",
     "lang": "tr",
-    "code": 63,
-    "version": "16.63",
+    "code": 65,
+    "version": "16.65",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -6037,10 +6094,10 @@
   {
     "name": "Aniyomi: AsyaAnimeleri",
     "pkg": "eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri",
-    "apk": "aniyomi-tr.asyaanimeleri-v16.37.apk",
+    "apk": "aniyomi-tr.asyaanimeleri-v16.39.apk",
     "lang": "tr",
-    "code": 37,
-    "version": "16.37",
+    "code": 39,
+    "version": "16.39",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
