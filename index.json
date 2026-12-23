@@ -419,6 +419,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Castle TV",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.castletv",
+    "apk": "aniyomi-all.castletv-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "Castle TV",
+        "lang": "all",
+        "id": "2505380552862183475",
+        "baseUrl": "https://api.hlowb.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: ChineseAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.chineseanime",
     "apk": "aniyomi-all.chineseanime-v16.47.apk",
