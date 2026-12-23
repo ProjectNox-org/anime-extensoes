@@ -2942,6 +2942,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Lunar",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.lunar",
+    "apk": "aniyomi-en.lunar-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Lunar",
+        "lang": "en",
+        "id": "1400058236067941198",
+        "baseUrl": "https://lunarx.cz",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Mapple",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.mapple",
     "apk": "aniyomi-en.mapple-v16.15.apk",
