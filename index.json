@@ -2315,6 +2315,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Animex",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animex",
+    "apk": "aniyomi-en.animex-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Animex",
+        "lang": "en",
+        "id": "164516129791591247",
+        "baseUrl": "https://animex.one",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Animostream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animostream",
     "apk": "aniyomi-en.animostream-v16.5.apk",
