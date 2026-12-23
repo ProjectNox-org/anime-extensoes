@@ -2773,10 +2773,10 @@
   {
     "name": "Aniyomi: HexaWatch",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.hexawatch",
-    "apk": "aniyomi-en.hexawatch-v16.17.apk",
+    "apk": "aniyomi-en.hexawatch-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "16.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
