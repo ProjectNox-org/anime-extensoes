@@ -1614,10 +1614,10 @@
   {
     "name": "Aniyomi: WIT ANIME",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.witanime",
-    "apk": "aniyomi-ar.witanime-v16.80.apk",
+    "apk": "aniyomi-ar.witanime-v16.81.apk",
     "lang": "ar",
-    "code": 80,
-    "version": "16.80",
+    "code": 81,
+    "version": "16.81",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
