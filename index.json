@@ -1386,10 +1386,10 @@
   {
     "name": "Aniyomi: Anime4up",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.anime4up",
-    "apk": "aniyomi-ar.anime4up-v16.98.apk",
+    "apk": "aniyomi-ar.anime4up-v16.100.apk",
     "lang": "ar",
-    "code": 98,
-    "version": "16.98",
+    "code": 100,
+    "version": "16.100",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1424,10 +1424,10 @@
   {
     "name": "Aniyomi: AnimeLek",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.animelek",
-    "apk": "aniyomi-ar.animelek-v16.50.apk",
+    "apk": "aniyomi-ar.animelek-v16.52.apk",
     "lang": "ar",
-    "code": 50,
-    "version": "16.50",
+    "code": 52,
+    "version": "16.52",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1443,10 +1443,10 @@
   {
     "name": "Aniyomi: Animerco",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.animerco",
-    "apk": "aniyomi-ar.animerco-v16.77.apk",
+    "apk": "aniyomi-ar.animerco-v16.79.apk",
     "lang": "ar",
-    "code": 77,
-    "version": "16.77",
+    "code": 79,
+    "version": "16.79",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1614,10 +1614,10 @@
   {
     "name": "Aniyomi: WIT ANIME",
     "pkg": "eu.kanade.tachiyomi.animeextension.ar.witanime",
-    "apk": "aniyomi-ar.witanime-v16.78.apk",
+    "apk": "aniyomi-ar.witanime-v16.80.apk",
     "lang": "ar",
-    "code": 78,
-    "version": "16.78",
+    "code": 80,
+    "version": "16.80",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -1625,7 +1625,7 @@
         "name": "WIT ANIME",
         "lang": "ar",
         "id": "8940958730943730988",
-        "baseUrl": "https://www.witanime.net",
+        "baseUrl": "https://witanime.site",
         "versionId": 1
       }
     ]
@@ -3590,10 +3590,10 @@
   {
     "name": "Aniyomi: az-animex",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.azanimex",
-    "apk": "aniyomi-es.azanimex-v16.6.apk",
+    "apk": "aniyomi-es.azanimex-v16.8.apk",
     "lang": "es",
-    "code": 6,
-    "version": "16.6",
+    "code": 8,
+    "version": "16.8",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3856,10 +3856,10 @@
   {
     "name": "Aniyomi: Hentaila",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaila",
-    "apk": "aniyomi-es.hentaila-v16.63.apk",
+    "apk": "aniyomi-es.hentaila-v16.65.apk",
     "lang": "es",
-    "code": 63,
-    "version": "16.63",
+    "code": 65,
+    "version": "16.65",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -3894,10 +3894,10 @@
   {
     "name": "Aniyomi: Jkanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.jkanime",
-    "apk": "aniyomi-es.jkanime-v16.70.apk",
+    "apk": "aniyomi-es.jkanime-v16.72.apk",
     "lang": "es",
-    "code": 70,
-    "version": "16.70",
+    "code": 72,
+    "version": "16.72",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -3989,10 +3989,10 @@
   {
     "name": "Aniyomi: LegionAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.legionanime",
-    "apk": "aniyomi-es.legionanime-v16.66.apk",
+    "apk": "aniyomi-es.legionanime-v16.68.apk",
     "lang": "es",
-    "code": 66,
-    "version": "16.66",
+    "code": 68,
+    "version": "16.68",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
