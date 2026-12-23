@@ -3037,6 +3037,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Nepu",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.nepu",
+    "apk": "aniyomi-en.nepu-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Nepu",
+        "lang": "en",
+        "id": "2876617969688770665",
+        "baseUrl": "https://nepu.io",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Oppai Stream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.oppaistream",
     "apk": "aniyomi-en.oppaistream-v16.8.apk",
