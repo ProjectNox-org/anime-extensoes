@@ -3113,6 +3113,25 @@
     ]
   },
   {
+    "name": "Aniyomi: OneTouch TV",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.onetouchtv",
+    "apk": "aniyomi-en.onetouchtv-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "OneTouch TV",
+        "lang": "en",
+        "id": "4648047320965787791",
+        "baseUrl": "https://onetouchtv.xyz",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Oppai Stream",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.oppaistream",
     "apk": "aniyomi-en.oppaistream-v16.8.apk",
