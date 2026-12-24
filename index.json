@@ -2049,6 +2049,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Anigato",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.anigato",
+    "apk": "aniyomi-en.anigato-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "contentWarning": "SAFE",
+    "sources": [
+      {
+        "name": "Anigato",
+        "lang": "en",
+        "id": "5664336936615709295",
+        "baseUrl": "https://anigato.lol",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: AniHQ",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anihq",
     "apk": "aniyomi-en.anihq-v16.11.apk",
