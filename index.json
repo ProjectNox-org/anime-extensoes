@@ -2754,10 +2754,10 @@
   {
     "name": "Aniyomi: HentaiHaven",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
-    "apk": "aniyomi-en.hentaihaven-v16.17.apk",
+    "apk": "aniyomi-en.hentaihaven-v16.18.apk",
     "lang": "en",
-    "code": 17,
-    "version": "16.17",
+    "code": 18,
+    "version": "16.18",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -2765,6 +2765,41 @@
         "name": "HentaiHaven",
         "lang": "en",
         "id": "1700779054663752842",
+        "baseUrl": "https://hentaihaven.xxx",
+        "versionId": 1
+      },
+      {
+        "name": "HentaiHaven",
+        "lang": "pt-BR",
+        "id": "3312521348467398462",
+        "baseUrl": "https://hentaihaven.xxx",
+        "versionId": 1
+      },
+      {
+        "name": "HentaiHaven",
+        "lang": "pt",
+        "id": "2342676222582990307",
+        "baseUrl": "https://hentaihaven.xxx",
+        "versionId": 1
+      },
+      {
+        "name": "HentaiHaven",
+        "lang": "es",
+        "id": "4371943296469545464",
+        "baseUrl": "https://hentaihaven.xxx",
+        "versionId": 1
+      },
+      {
+        "name": "HentaiHaven",
+        "lang": "de",
+        "id": "8037829257628790063",
+        "baseUrl": "https://hentaihaven.xxx",
+        "versionId": 1
+      },
+      {
+        "name": "HentaiHaven",
+        "lang": "ru",
+        "id": "4258550238179843598",
         "baseUrl": "https://hentaihaven.xxx",
         "versionId": 1
       }
