@@ -5247,10 +5247,10 @@
   {
     "name": "Aniyomi: AnimesFHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesfhd",
-    "apk": "aniyomi-pt.animesfhd-v16.7.apk",
+    "apk": "aniyomi-pt.animesfhd-v16.8.apk",
     "lang": "pt-BR",
-    "code": 7,
-    "version": "16.7",
+    "code": 8,
+    "version": "16.8",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5258,7 +5258,7 @@
         "name": "AnimesFHD",
         "lang": "pt-BR",
         "id": "6048846597387652068",
-        "baseUrl": "https://animesfhd.net",
+        "baseUrl": "https://animesfhd.org",
         "versionId": 1
       }
     ]
