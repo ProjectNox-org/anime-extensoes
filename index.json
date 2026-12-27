@@ -40,10 +40,10 @@
   {
     "name": "Aniyomi: AniPM",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.anipm",
-    "apk": "aniyomi-all.anipm-v16.12.apk",
+    "apk": "aniyomi-all.anipm-v16.13.apk",
     "lang": "all",
-    "code": 12,
-    "version": "16.12",
+    "code": 13,
+    "version": "16.13",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -238,8 +238,8 @@
       },
       {
         "name": "AniPM",
-        "lang": "fil",
-        "id": "2177431855843475878",
+        "lang": "tl",
+        "id": "1966666699529727912",
         "baseUrl": "https://anipm.pk",
         "versionId": 1
       },
@@ -280,13 +280,6 @@
       },
       {
         "name": "AniPM",
-        "lang": "yue",
-        "id": "7755555978096041325",
-        "baseUrl": "https://anipm.pk",
-        "versionId": 1
-      },
-      {
-        "name": "AniPM",
         "lang": "jv",
         "id": "3680549839114602208",
         "baseUrl": "https://anipm.pk",
@@ -322,13 +315,6 @@
       },
       {
         "name": "AniPM",
-        "lang": "new",
-        "id": "8203168681703391967",
-        "baseUrl": "https://anipm.pk",
-        "versionId": 1
-      },
-      {
-        "name": "AniPM",
         "lang": "sk",
         "id": "2459573731017299565",
         "baseUrl": "https://anipm.pk",
@@ -359,13 +345,6 @@
         "name": "AniPM",
         "lang": "ch",
         "id": "1359386709347134379",
-        "baseUrl": "https://anipm.pk",
-        "versionId": 1
-      },
-      {
-        "name": "AniPM",
-        "lang": "cmn",
-        "id": "3146848755986215514",
         "baseUrl": "https://anipm.pk",
         "versionId": 1
       },
@@ -2754,10 +2733,10 @@
   {
     "name": "Aniyomi: HentaiHaven",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
-    "apk": "aniyomi-en.hentaihaven-v16.19.apk",
+    "apk": "aniyomi-en.hentaihaven-v16.20.apk",
     "lang": "en",
-    "code": 19,
-    "version": "16.19",
+    "code": 20,
+    "version": "16.20",
     "nsfw": 1,
     "contentWarning": "NSFW",
     "sources": [
@@ -2765,41 +2744,6 @@
         "name": "HentaiHaven",
         "lang": "en",
         "id": "1700779054663752842",
-        "baseUrl": "https://hentaihaven.xxx",
-        "versionId": 1
-      },
-      {
-        "name": "HentaiHaven",
-        "lang": "pt-BR",
-        "id": "3312521348467398462",
-        "baseUrl": "https://hentaihaven.xxx",
-        "versionId": 1
-      },
-      {
-        "name": "HentaiHaven",
-        "lang": "pt",
-        "id": "2342676222582990307",
-        "baseUrl": "https://hentaihaven.xxx",
-        "versionId": 1
-      },
-      {
-        "name": "HentaiHaven",
-        "lang": "es",
-        "id": "4371943296469545464",
-        "baseUrl": "https://hentaihaven.xxx",
-        "versionId": 1
-      },
-      {
-        "name": "HentaiHaven",
-        "lang": "de",
-        "id": "8037829257628790063",
-        "baseUrl": "https://hentaihaven.xxx",
-        "versionId": 1
-      },
-      {
-        "name": "HentaiHaven",
-        "lang": "ru",
-        "id": "4258550238179843598",
         "baseUrl": "https://hentaihaven.xxx",
         "versionId": 1
       }
@@ -5247,10 +5191,10 @@
   {
     "name": "Aniyomi: AnimesFHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesfhd",
-    "apk": "aniyomi-pt.animesfhd-v16.8.apk",
+    "apk": "aniyomi-pt.animesfhd-v16.9.apk",
     "lang": "pt-BR",
-    "code": 8,
-    "version": "16.8",
+    "code": 9,
+    "version": "16.9",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
@@ -5258,7 +5202,7 @@
         "name": "AnimesFHD",
         "lang": "pt-BR",
         "id": "6048846597387652068",
-        "baseUrl": "https://animesfhd.org",
+        "baseUrl": "https://animesfhd.net",
         "versionId": 1
       }
     ]
