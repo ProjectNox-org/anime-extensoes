@@ -400,10 +400,10 @@
   {
     "name": "Aniyomi: Castle TV",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.castletv",
-    "apk": "aniyomi-all.castletv-v16.2.apk",
+    "apk": "aniyomi-all.castletv-v16.3.apk",
     "lang": "all",
-    "code": 2,
-    "version": "16.2",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 1,
     "contentWarning": "MIXED",
     "sources": [
@@ -2030,10 +2030,10 @@
   {
     "name": "Aniyomi: Anigato",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anigato",
-    "apk": "aniyomi-en.anigato-v16.2.apk",
+    "apk": "aniyomi-en.anigato-v16.3.apk",
     "lang": "en",
-    "code": 2,
-    "version": "16.2",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
