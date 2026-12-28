@@ -5933,10 +5933,10 @@
   {
     "name": "Aniyomi: Tomato",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.tomato",
-    "apk": "aniyomi-pt.tomato-v16.19.apk",
+    "apk": "aniyomi-pt.tomato-v16.20.apk",
     "lang": "pt-BR",
-    "code": 19,
-    "version": "16.19",
+    "code": 20,
+    "version": "16.20",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
