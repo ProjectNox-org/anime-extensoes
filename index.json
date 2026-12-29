@@ -3949,10 +3949,10 @@
   {
     "name": "Aniyomi: Jkanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.jkanime",
-    "apk": "aniyomi-es.jkanime-v16.73.apk",
+    "apk": "aniyomi-es.jkanime-v16.74.apk",
     "lang": "es",
-    "code": 73,
-    "version": "16.73",
+    "code": 74,
+    "version": "16.74",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
