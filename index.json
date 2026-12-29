@@ -5455,6 +5455,25 @@
     ]
   },
   {
+    "name": "Aniyomi: Anitsu",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.anitsu",
+    "apk": "aniyomi-pt.anitsu-v16.11.apk",
+    "lang": "pt-BR",
+    "code": 11,
+    "version": "16.11",
+    "nsfw": 1,
+    "contentWarning": "MIXED",
+    "sources": [
+      {
+        "name": "Anitsu",
+        "lang": "pt-BR",
+        "id": "2029368868455794444",
+        "baseUrl": "https://nuvem.twicestans.moe",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Anitube",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.anitube",
     "apk": "aniyomi-pt.anitube-v16.35.apk",
