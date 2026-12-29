@@ -455,6 +455,25 @@
     ]
   },
   {
+    "name": "Aniyomi: EroMe",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.erome",
+    "apk": "aniyomi-all.erome-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "NSFW",
+    "sources": [
+      {
+        "name": "EroMe",
+        "lang": "all",
+        "id": "1223418322514738555",
+        "baseUrl": "https://www.erome.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: 4KHDHub",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
     "apk": "aniyomi-all.fourkhdhub-v16.5.apk",
