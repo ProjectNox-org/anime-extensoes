@@ -1325,6 +1325,25 @@
     "torrent": 1
   },
   {
+    "name": "Aniyomi: TubePussy",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.tubepussy",
+    "apk": "aniyomi-all.tubepussy-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 1,
+    "contentWarning": "NSFW",
+    "sources": [
+      {
+        "name": "TubePussy",
+        "lang": "all",
+        "id": "7902693321996391294",
+        "baseUrl": "https://tubepussy.org",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Xnxx",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.xnxx",
     "apk": "aniyomi-all.xnxx-v16.6.apk",
